@@ -4,7 +4,7 @@
 
 Two things, over two separate transports.
 
-**1. Fifty `mcp__figma__*` tools for the agent**
+**1. 56 `mcp__figma__*` tools for the agent**
 
 - Connects `https://mcp.figma.com/mcp`
 - Read: design context, screenshots, variables, libraries, Code Connect maps, comments, motion data
