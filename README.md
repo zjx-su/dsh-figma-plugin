@@ -37,11 +37,17 @@ propose（只记录，不写） → 面板里看到 diff → 人点「应用」�
 
 ```bash
 # 1. 取得代码
-git clone https://github.com/<github-user>/dsh-figma-plugin.git
+git clone https://github.com/zjx-su/dsh-figma-plugin.git
 cd dsh-figma-plugin
 
 # 2. 在 DSH 里安装：侧栏 → Plugins → Add plugin → 选择这个目录
 #    安装后 profile 的 package.json 会出现 "@local/dsh-figma-mcp": "link:<路径>"
+```
+
+一行装完（DSH 0.2.2-rc.5 起）：
+
+```bash
+dsh plugin add github:zjx-su/dsh-figma-plugin
 ```
 
 也可以打成 tgz 传到别的机器：
@@ -182,9 +188,15 @@ Before writing, the prior value of every touched property is snapshotted; `undo`
 Requires DSH `>=0.2.2-rc.5 <0.3.0` and Node `>=20`.
 
 ```bash
-git clone https://github.com/<github-user>/dsh-figma-plugin.git
+git clone https://github.com/zjx-su/dsh-figma-plugin.git
 cd dsh-figma-plugin
 # Then in DSH: sidebar → Plugins → Add plugin → pick this directory
+```
+
+One line, on DSH 0.2.2-rc.5 and later:
+
+```bash
+dsh plugin add github:zjx-su/dsh-figma-plugin
 ```
 
 Or pack it for another machine:
