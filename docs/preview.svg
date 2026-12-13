@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="20" fill="#f3f5f9"/>
+
+  <!-- left: design canvas -->
+  <rect x="48" y="64" width="212" height="172" rx="16" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <rect x="72" y="88" width="164" height="18" rx="5" fill="#e4edf8"/>
+  <rect x="72" y="116" width="76" height="62" rx="8" fill="#cfe0f2"/>
+  <rect x="160" y="116" width="76" height="62" rx="8" fill="#e4edf8"/>
+  <rect x="72" y="190" width="164" height="14" rx="5" fill="#e4edf8"/>
+  <g fill="#8fa6bf">
+    <rect x="72" y="212" width="52" height="10" rx="4"/>
+    <rect x="132" y="212" width="34" height="10" rx="4"/>
+  </g>
+
+  <!-- connector -->
+  <path d="M276 150h72" fill="none" stroke="#247bbf" stroke-width="3" stroke-linecap="round"/>
+  <path d="M338 140l12 10-12 10" fill="none" stroke="#247bbf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- right: tool call rows -->
+  <rect x="364" y="64" width="228" height="172" rx="16" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <rect x="388" y="88" width="180" height="30" rx="7" fill="#e4edf8"/>
+  <rect x="388" y="130" width="180" height="30" rx="7" fill="#e4edf8"/>
+  <rect x="388" y="172" width="180" height="30" rx="7" fill="#247bbf"/>
+  <g fill="#247bbf">
+    <circle cx="404" cy="103" r="4"/>
+    <circle cx="404" cy="145" r="4"/>
+  </g>
+  <circle cx="404" cy="187" r="4" fill="#ffffff"/>
+  <path d="M422 103h116m-116 42h116" fill="none" stroke="#9cacc0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M422 187h96" fill="none" stroke="#dce8f6" stroke-width="3" stroke-linecap="round"/>
+</svg>

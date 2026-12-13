@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Build output and packed artifacts
+*.tgz
+dist/
+lib/
+
+# Local credentials and machine state
+.credentials.yaml
+*.credentials.*
+.env
+.env.*
+!.env.example
+*.bak-*
+
+# Debug scripts kept for local reproduction only
+probe-*.mjs
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/

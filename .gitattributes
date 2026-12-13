@@ -1,0 +1,6 @@
+# Normalize line endings: the plugin runs on Node and does not care, but a
+# consistent checkout keeps diffs readable across Windows and POSIX machines.
+* text=auto eol=lf
+
+*.png binary
+*.tgz binary

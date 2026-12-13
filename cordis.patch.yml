@@ -1,0 +1,25 @@
+# Figma for DeepSeek Harness.
+#
+# Two rows, deliberately separate:
+#   figma-mcp        — the upstream Figma MCP server as mcp__figma__* tools
+#   figma-workbench  — this package's Host service, loopback route, and the
+#                      right-Sidebar panel that lists projects and previews frames
+- insert:
+    - id: figma-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject:
+        - tools
+        - credentials
+      config:
+        serverName: figma
+        transport: streamable-http
+        url: https://mcp.figma.com/mcp
+        headers:
+          Authorization: 'Bearer ${credential:FIGMA_MCP_TOKEN}'
+        expandTemplates: true
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 120000
+        failOnStartupError: false
+    - id: figma-workbench
+      name: '@local/dsh-figma-mcp'
+      config: {}

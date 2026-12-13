@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Figma",
+    "description": "Browse and edit Figma inside DSH: a full-page canvas, a page and layer tree, and an editable property panel. Writes go through the Figma Plugin API, so a change appears immediately in an open Figma client; bulk changes can be proposed and approved first, and edits are undoable. Reading uses REST (FIGMA_PAT); editing uses MCP (FIGMA_MCP_TOKEN).",
+    "detail": "docs/DETAIL.md"
+  }
+}

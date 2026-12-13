@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Figma",
+    "description": "在 DSH 里浏览与编辑 Figma：整页画布、页面与图层树、可编辑的属性面板。写入走 Figma Plugin API，改动会立即反映到已打开的 Figma 客户端；批量改动可先提案再审批，并支持撤销。读取走 REST（FIGMA_PAT），编辑走 MCP（FIGMA_MCP_TOKEN）。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
